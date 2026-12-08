@@ -82,9 +82,9 @@ if __name__ == "__main__":
     account.withdraw(200.0, "1234")
     print(f"Баланс счёта: {account.balance}")
 
-    for amount, pin in ((1400.0, "1234"), (100.0, "0000"), (0.0, "1234")):
+    for withdrawal_amount, entered_pin in ((1400.0, "1234"), (100.0, "0000"), (0.0, "1234")):
         try:
-            account.withdraw(amount, pin)
+            account.withdraw(withdrawal_amount, entered_pin)
         except ValueError as error:
             print(f"Ошибка снятия: {error}")
 
